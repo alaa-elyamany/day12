@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> new_Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+<header class="bg-body-secondary">
+    <h1>Modern JavaScript Operations</h1>
+    <p class="text-secondary p-2">Explore core JavaScript concepts through interactive operations without DOM manipulation</p>
+</header>
+<main class="bg-body-secondary">
+    <div class="container">
+        <div class="row d-flex justify-content-evenly justify-content-center">
+<div class="card col-4 col-md-6 col-sm-12 mt-3" style="width: 400px;">
+  <div class="card-header fs-5 text text-white">
+   <i class="fa-solid fa-layer-group"></i> Array Operations
+  </div>
+  <div class="card-body">
+    <p class="card-text">Perform various manipulations includind:</p>
+   <ul>
+    <li><span>•</span> Adding/removing elements(push,pop,shift,unshift)</li>
+    <li><span>•</span> Slicing and splicing arrays</li>
+    <li><span>•</span> Transforming with map, filter, reduce</li>
+    <li><span>•</span> Combining and copying arrays</li>
+    <li><span>•</span> Searching and sorting elements</li>
+   </ul>
+    <a href="#" class="btn btn-primary rounded-pill" style="width: 100%;" onclick="array_operation()">Run Array Operations</a>
+  </div>
+</div>
+
+<div class="card card col-4 col-md-6 col-sm-12  mt-3" style="width: 400px;">
+  <div class="card-header fs-5 text text-white">
+   <i class="fa-solid fa-single-quote-right"></i> String Operations
+  </div>
+  <div class="card-body">
+    <p class="card-text">Manipulate and analyze text string including:</p>
+    <ul>
+    <li><span>•</span> Changing case(upper/lower)</li>
+    <li><span>•</span> Searching within strings</li>
+    <li><span>•</span> Extracting substrings</li>
+    <li><span>•</span> Splitting and joining</li>
+    <li><span>•</span> Replacing text patterns</li>
+    <li><span>•</span> String formatting</li>
+   </ul>
+    <a href="#" class="btn btn-primary rounded-pill" style="width: 100%;" onclick="string_operation()">Run String Operations</a>
+  </div>
+</div>
+
+<div class="card card col-4 col-md-6 col-sm-12  mt-3" style="width: 400px;">
+  <div class="card-header fs-5 text text-white">
+    <i class="fa fa-cube rounded-circle" aria-hidden="true"></i> Object Operations
+  </div>
+  <div class="card-body">
+    <p class="card-text">Work with JavaScript object including:</p>
+    <ul>
+    <li><span>•</span> Creating and modifying object</li>
+    <li><span>•</span> Accessing nested properties</li>
+    <li><span>•</span> Object iteration medthods</li>
+    <li><span>•</span> Getting keys/values</li>
+    <li><span>•</span> Object copying and merging</li>
+    <li><span>•</span> JSON serialization</li>
+   </ul>
+    <a href="#" class="btn btn-primary rounded-pill" style="width: 100%;" onclick="object_operation()">Run Object Operations</a>
+  </div>
+</div>
+
+<div class="card card col-4 col-md-6 col-sm-12  mt-3" style="width: 400px;">
+  <div class="card-header fs-5 text text-white">
+   <i class="fa-solid fa-code"></i> Function Operations
+  </div>
+  <div class="card-body">
+    <p class="card-text">Explore JavaScript functions including:</p>
+    <ul>
+    <li><span>•</span> Function declarations vs expressions</li>
+    <li><span>•</span> Arrow functions</li>
+    <li><span>•</span> Higher-order functions</li>
+    <li><span>•</span> Closures and private variables</li>
+    <li><span>•</span> Callback patterns</li>
+    <li><span>•</span> Recursive functions</li>
+   </ul>
+    <a href="#" class="btn btn-primary rounded-pill" style="width: 100%;" onclick="Function_operations()">Run Function Operations</a>
+  </div>
+</div>
+
+<div class="card card col-4 col-md-6 col-sm-12  mt-3" style="width: 400px;">
+  <div class="card-header fs-5 text text-white">
+   <i class="fa-solid fa-coins"></i> Data Processing
+  </div>
+  <div class="card-body">
+    <p class="card-text">process sample datasets including:</p>
+    <ul>
+    <li><span>•</span> Product inventory</li>
+    <li><span>•</span>Employee records processing</li>
+    <li><span>•</span> Data aggeregation</li>
+    <li><span>•</span> Statistical calculations</li>
+    <li><span>•</span> Grouping and categorization</li>
+    <li><span>•</span> Data transforming</li>
+   </ul>
+    <a href="#" class="btn btn-primary rounded-pill" style="width: 100%;" onclick="data_processing()">Run  Data Processing</a>
+  </div>
+</div>
+
+<div class="card card col-4 col-md-6 col-sm-12  mt-3" style="width: 400px;">
+  <div class="card-header fs-5 text text-white">
+   <i class="fa-solid fa-magnifying-glass"></i> Searching Operations
+  </div>
+  <div class="card-body">
+    <p class="card-text">Search through data including:</p>
+    <ul>
+    <li><span>•</span> Text search in strings</li>
+    <li><span>•</span>Finding array elements</li>
+    <li><span>•</span> Object property search</li>
+    <li><span>•</span> Case-insensitive search</li>
+    <li><span>•</span> Partial match search</li>
+    <li><span>•</span> Multi-criteria search</li>
+   </ul>
+    <a href="#" class="btn btn-primary rounded-pill" style="width: 100%;" onclick="searching()">Run Searching Operations </a>
+  </div>
+</div>
+
+<div class="card card col-4 col-md-6 col-sm-12  mt-3" style="width: 400px;">
+  <div class="card-header fs-5 text text-white">
+    <i class="fa-solid fa-arrow-down-wide-short"></i> Sort Operations
+  </div>
+  <div class="card-body">
+    <p class="card-text">Sort data in various ways:</p>
+    <ul>
+    <li><span>•</span> Alphabetical sorting</li>
+    <li><span>•</span>Numerical sorting</li>
+    <li><span>•</span> Custom sort functions</li>
+    <li><span>•</span> Asscending / descending order</li>
+    <li><span>•</span> Multi-property sorting</li>
+    <li><span>•</span> Localized string sorting</li>
+   </ul>
+    <a href="#" class="btn btn-primary rounded-pill" style="width: 100%;" onclick="sorting()">Run Sort Operations</a>
+  </div>
+</div>
+
+<div class="card card col-4 col-md-6 col-sm-12  mt-3" style="width: 400px;">
+  <div class="card-header fs-5 text text-white">
+    <i class="fa-solid fa-filter"></i> Filter Operations
+  </div>
+  <div class="card-body">
+    <p class="card-text">Filter datasets based on criteria:</p>
+     <ul>
+    <li><span>•</span> Range filering(numbers,dates)</li>
+    <li><span>•</span>Category filering</li>
+    <li><span>•</span> Multiple condition filters </li>
+    <li><span>•</span> Text content filters</li>
+    <li><span>•</span> Custom filter functions</li>
+    <li><span>•</span> Chaining filters </li>
+   </ul>
+    <a href="#" class="btn btn-primary rounded-pill" style="width: 100%;" onclick="filting()">Run Filter Operations</a>
+  </div>
+</div>
+
+<div class="card card col-4 col-md-6 col-sm-12  mt-3" style="width: 400px;">
+  <div class="card-header fs-5 text text-white">
+   <i class="fa-solid fa-square-root-variable"></i> Math Operations
+  </div>
+  <div class="card-body">
+    <p class="card-text">Perform mathematical calculations:</p>
+    <ul>
+    <li><span>•</span> Basic arithmetic</li>
+    <li><span>•</span>Advanced math functions </li>
+    <li><span>•</span> Random number generation </li>
+    <li><span>•</span> Rounding operations </li>
+    <li><span>•</span> Exponents and roots</li>
+    <li><span>•</span> Trigonometric functions </li>
+   </ul>
+    <a href="#" class="btn btn-primary rounded-pill" style="width: 100%;" onclick="maths()">Run Math Operations </a>
+  </div>
+</div>
+
+<div class="card card col-4 col-md-6 col-sm-12  mt-3" style="width: 400px;">
+  <div class="card-header fs-5 text text-white">
+    <i class="fa-solid fa-calendar-days"></i> Date Operations
+  </div>
+  <div class="card-body">
+    <p class="card-text">Work with dates and times</p>
+     <ul>
+    <li><span>•</span> Date creation and parsing</li>
+    <li><span>•</span>Date component access</li>
+    <li><span>•</span>Date formatting</li>
+    <li><span>•</span> Date arithmetic</li>
+    <li><span>•</span> Date differences</li>
+    <li><span>•</span> Date comparisons</li>
+   </ul>
+    <a href="#" class="btn btn-primary rounded-pill" style="width: 100%;" onclick="datte()">Run Date Operations </a>
+  </div>
+</div>
+
+<div class="card card col-4 col-md-6 col-sm-12  mt-3" style="width: 400px;">
+  <div class="card-header fs-5 text text-white">
+   <i class="fa-solid fa-brain"></i> Advanced Functions
+  </div>
+  <div class="card-body">
+   
+    <p class="card-text">Explore advanced function concepts:</p>
+     <ul>
+    <li><span>•</span> Recursive function</li>
+    <li><span>•</span>Memoization</li>
+    <li><span>•</span> Currying </li>
+    <li><span>•</span> Function composition</li>
+    <li><span>•</span> Promises(simulated)</li>
+    <li><span>•</span> Higher-order patterns</li>
+   </ul>
+    <a href="#" class="btn btn-primary rounded-pill" style="width: 100%;" onclick="advanced()">Run  Advanced Functions</a>
+  </div>
+</div>
+
+<div class="card card col-4 col-md-6 col-sm-12  mt-3" style="width: 400px;">
+  <div class="card-header fs-5 text text-white">
+   <i class="fa-solid fa-arrow-right-from-bracket"></i> Exit Application
+  </div>
+  <div class="card-body">
+    <p class="card-text">Close the application</p>
+     <ul>
+    <li><span>•</span> Confirm before exiting</li>
+    <li><span>•</span>Display farewell message</li>
+    <li><span>•</span> Clean up resources </li>
+   </ul>
+    <a href="#" class="btn button btn-primary rounded-pill text-white" style="width: 100%;" onclick="exit()"> Exit Application</a>
+  </div>
+</div>
+        </div>
+    </div>
+
+    
+      
+</main>
+
+
+   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script> 
+</body>
+</html>
